@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090e0b">
+  <title>Укрытие 07 — Бункер онлайн</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">УКРЫТИЕ <span>07</span></div>
+      <div class="status"><i></i> СИСТЕМА АКТИВНА</div>
+    </header>
+
+    <main>
+      <section id="home" class="screen active">
+        <div class="hero">
+          <div class="eyebrow">ПОСЛЕДНИЙ ШАНС НА ВЫЖИВАНИЕ</div>
+          <h1>БУНКЕР<span> 07</span></h1>
+          <p>Мир изменился. Мест внутри хватит не всем.</p>
+        </div>
+
+        <div class="panel">
+          <h2>ИГРОВОЙ ЦЕНТР</h2>
+          <label for="playerName">ТВОЁ ИМЯ</label>
+          <input id="playerName" maxlength="20" placeholder="Введи имя">
+
+          <button id="createRoom" class="primary">СОЗДАТЬ КОМНАТУ</button>
+
+          <div class="separator">ИЛИ ПРИСОЕДИНИТЬСЯ</div>
+          <input id="roomCode" maxlength="10" placeholder="КОД КОМНАТЫ">
+          <button id="joinRoom" class="secondary">ВОЙТИ В КОМНАТУ</button>
+        </div>
+      </section>
+
+      <section id="lobby" class="screen">
+        <div class="panel">
+          <div class="eyebrow">ЗАКРЫТОЕ УБЕЖИЩЕ</div>
+          <h2>КОМНАТА <span id="roomCodeDisplay">------</span></h2>
+          <button id="copyCode" class="secondary">КОПИРОВАТЬ КОД</button>
+          <h3>УЧАСТНИКИ</h3>
+          <div id="playersList"></div>
+          <p id="playerCount">Игроков: 0</p>
+          <button id="startGame" class="primary">НАЧАТЬ ИГРУ</button>
+          <button id="leaveRoom" class="secondary">ПОКИНУТЬ КОМНАТУ</button>
+        </div>
+      </section>
+
+      <section id="game" class="screen">
+        <div class="panel">
+          <div class="eyebrow">ЭТАП ВЫЖИВАНИЯ</div>
+          <h2 id="roundTitle">РАСКРЫТИЕ ХАРАКТЕРИСТИК</h2>
+          <div id="timer">ОЖИДАНИЕ</div>
+          <div id="myCard" class="character-card"></div>
+          <h3>ИГРОКИ</h3>
+          <div id="gamePlayers"></div>
+          <button id="revealCard" class="primary">РАСКРЫТЬ ХАРАКТЕРИСТИКУ</button>
+          <button id="voteButton" class="secondary">ПЕРЕЙТИ К ГОЛОСОВАНИЮ</button>
+          <div id="votingArea"></div>
+        </div>
+      </section>
+    </main>
+
+    <section class="communication">
+      <div class="panel">
+        <h3>СВЯЗЬ УБЕЖИЩА</h3>
+        <div id="voiceStatus">Голосовой чат не подключён</div>
+        <button id="micButton" class="secondary">ВКЛЮЧИТЬ МИКРОФОН</button>
+        <div id="messages" class="messages"></div>
+        <div class="chat-input">
+          <input id="messageInput" placeholder="Написать сообщение...">
+          <button id="sendMessage">➤</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>УКРЫТИЕ 07 · ПРОТОКОЛ ВЫЖИВАНИЯ</footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
